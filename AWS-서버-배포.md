@@ -6,8 +6,6 @@
     
 2.  도커 이미지 생성 / 허브 업로드
     
-3.  
-
 ```
 # Dockerfile 생성
 FROM openjdk:11
