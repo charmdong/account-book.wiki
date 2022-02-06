@@ -25,13 +25,10 @@ docker push chungdk1117/account-book
 3\. AWS 인스턴스 생성
 
 a. 인스턴스 생성 - Amazon Linux 2
-
-![](blob:https://machine-kmg.atlassian.net/2b2c2108-5716-466f-9cab-3bf1ce994e06#media-blob-url=true&id=1287bff8-b4e0-4e09-80a5-ba4530723eb7&collection=contentId-53182465&contextId=53182465&mimeType=image%2Fpng&name=image-20220123-073726.png&size=158582&height=242&width=1413&alt=)
+![Unknown-1](https://user-images.githubusercontent.com/24769585/152668020-4dbbad6d-39d0-4dc8-860a-670837254c54.png)
 
 b. 보안 그룹 생성 - 로컬 ip 접근 추가
-
-![](blob:https://machine-kmg.atlassian.net/9ce4535e-05f9-4e62-8b29-c4f3d6e3522a#media-blob-url=true&id=d21b1c42-ccae-41fa-acbd-990274af4a5d&collection=contentId-53182465&contextId=53182465&mimeType=image%2Fpng&name=image-20220123-074150.png&size=39732&height=101&width=1263&alt=)
-
+![Unknown-2](https://user-images.githubusercontent.com/24769585/152668017-d5504b11-0260-4354-8f6f-3dded864b135.png)
 c. SSH로 서버 Access
 ```
 # local cmd에서 pem키 있는 디렉토리로 이동 후 권한 부여
