@@ -28,7 +28,7 @@ a. 인스턴스 생성 - Amazon Linux 2
 ![Unknown-1](https://user-images.githubusercontent.com/24769585/152668020-4dbbad6d-39d0-4dc8-860a-670837254c54.png)
 
 b. 보안 그룹 생성 - 로컬 ip 접근 추가
-![Unknown-2](https://user-images.githubusercontent.com/24769585/152668017-d5504b11-0260-4354-8f6f-3dded864b135.png)
+
 c. SSH로 서버 Access
 ```
 # local cmd에서 pem키 있는 디렉토리로 이동 후 권한 부여
@@ -38,7 +38,8 @@ chmod 400 account-book-key.pem
 ssh -i "account-book-key.pem" ec2-user@ec2-3-38-191-204.ap-northeast-2.compute.amazonaws.com
 ```
 
-![](blob:https://machine-kmg.atlassian.net/151ea7ae-2b75-4be9-8357-830f064d3592#media-blob-url=true&id=ddab911f-e78f-467a-9033-566ee32747a1&collection=contentId-53182465&contextId=53182465&mimeType=image%2Fpng&name=image-20220123-075031.png&size=169211&height=455&width=808&alt=)
+![Unknown-3](https://user-images.githubusercontent.com/24769585/152668105-35df16a5-7228-44d1-8c98-05ca490325cc.png)
+
 
 4\. 도커 설치 / 이미지 pull
 ```
@@ -113,4 +114,5 @@ Defaults secure_path = /sbin:/bin:/usr/sbin:/usr/bin:/usr/local/bin
     -   querydsl SourcesDir clean 하면 왼쪽 디렉토리에서 /querydsl 파일이 클린되면서 빌드 complete !
         
 
-![](blob:https://machine-kmg.atlassian.net/14a9c27a-6396-4421-81d5-76c13ca5f5b8#media-blob-url=true&id=b6797281-7b91-4e72-91cc-e9f61d0d8d8f&collection=contentId-53182465&contextId=53182465&mimeType=image%2Fpng&name=image-20220123-075706.png&size=156514&height=332&width=804&alt=)
+
+![Unknown-4](https://user-images.githubusercontent.com/24769585/152668123-a691081b-4d1f-4bbe-aab1-df9e7d6b4c6e.png)
