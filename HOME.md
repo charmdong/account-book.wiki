@@ -1,1 +1,1 @@
-[1. TODO](/TODO)
+[1. TODO](wiki/TODO)
