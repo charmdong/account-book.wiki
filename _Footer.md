@@ -1,1 +1,0 @@
-![](https://reliablehandymanservice.com.au/wp-content/uploads/2014/12/footer-background-01.jpg)
