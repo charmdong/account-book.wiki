@@ -7,3 +7,6 @@ docker start Jenkins
 
 ### 2022.02.06 Sun [Jenkins Gradle 배포 오류]
 <img width="1416" alt="스크린샷 2022-02-06 오후 4 06 28" src="https://user-images.githubusercontent.com/24769585/152671053-0bd67fce-eadc-419c-a910-f9d05cca8e46.png">
+
+* #### 해결 방법
+[https://incomeplus.tistory.com/284](https://incomeplus.tistory.com/284)
