@@ -1,4 +1,4 @@
-1. ### [TODO](wiki/TODO)
+1. ### [TODO](https://github.com/charmdong/account-book/wiki/TODO)
 
 2. ### [요구사항 설계](wiki/요구사항-설계)
 
