@@ -23,6 +23,9 @@
 - Spring Boot (2.5.6)
 - JPA
 - H2
+- MySQL
+- Docker
+- AWS
 - Gradle
 - IntelliJ (2021.02)
 
