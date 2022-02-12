@@ -10,3 +10,7 @@ docker start Jenkins
 
 * #### 해결 방법
 [https://incomeplus.tistory.com/284](https://incomeplus.tistory.com/284)
+
+### 2022.02.12 Sat [Jenkins에서 docker-compose up 실행 시, ready for connection:mysql 이후 exited with code 1 에러 발생]
+- mysql 볼륨을 매핑하지 않아서 생긴 에러.
+- [Mysql 볼륨 매핑](https://stackoverflow.com/questions/52698909/mysql-docker-container-exited-with-code-1/52699154)
