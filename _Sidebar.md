@@ -10,5 +10,8 @@
     * [application.yml, docker-compose.yml 설정](https://github.com/charmdong/account-book/wiki/application.yml,-docker-compose.yml-설정)
     * [젠킨스, 도커로 프로젝트 빌드/배포](https://github.com/charmdong/account-book/wiki/젠킨스,-도커로-프로젝트-빌드/배포)
     * [아키텍쳐 버전 관리](https://github.com/charmdong/account-book/wiki/아키텍쳐-버전-관리)
-6. ### [ISSUE](ISSUE)
-7. ### [Utils](Utils)
+
+6. ### [Jenkins와 docker compose를 이용한 배포](https://github.com/charmdong/account-book/wiki/Jenkins와-docker-compose를-이용한-배포)
+
+7. ### [ISSUE](ISSUE)
+8. ### [Utils](Utils)
