@@ -461,7 +461,7 @@
                 <li><p data-renderer-start-pos="1146">차주 TO-DO 회의 </p>
                     <ul class="ak-ul" data-indent-level="2">
                         <li><p data-renderer-start-pos="1160">POSTMAN 테스트/코드 수정</p></li>
-                        <li><p data-renderer-start-pos="1177">Swagger yml 작성/p></li>
+                        <li><p data-renderer-start-pos="1177">Swagger yml 작성</p></li>
                         <li><p data-renderer-start-pos="1195">Filter, Interceptor 개념 파악</p></li>
                         <li><p data-renderer-start-pos="1195">*2/27 일요일 오전 10시 회의*</p></li>
                     </ul>
@@ -483,10 +483,23 @@
                                                             data-timestamp="1646438400000">2022년 3월 5일</span></span></p>
             </div>
         </td>
-        <td rowspan="1" colspan="1" colorname="" data-colwidth="562"><p data-renderer-start-pos="1471">&nbsp;</p></td>
+        <td rowspan="1" colspan="1" colorname="" data-colwidth="562">
+            <ul class="ak-ul" data-indent-level="1">
+                <li><p data-renderer-start-pos="1146">차주 TO-DO </p>
+                    <ul class="ak-ul" data-indent-level="2">
+                        <li><p data-renderer-start-pos="1160">로그, 로그인 체크 (다같이) 화이팅 !</p></li>
+                        <li><p data-renderer-start-pos="1177">Filter </p></li>
+                        <li><p data-renderer-start-pos="1195">(로그인 체크) Interceptor 적용 - 인가 / 로그</p></li>
+                        <li><p data-renderer-start-pos="1195">(로그인 체크) 세션(Controller) - 인증 </p></li>
+                        <li><p data-renderer-start-pos="1195">REST DOC </p></li>
+                        <li><p data-renderer-start-pos="1195">*3/6 일요일 오전 11시 회의* </p></li>
+                    </ul>
+                </li>
+            </ul>
+        </td>
         <td rowspan="1" colspan="1" colorname="" data-colwidth="179"><p data-renderer-start-pos="1475">&nbsp;</p></td>
     </tr>
-<tr>
+    <tr>
         <td rowspan="1" colspan="1" colorname="" data-colwidth="77">
             <div class="fabric-editor-block-mark sc-uJMKN jFQrcZ" data-align="center"><p data-renderer-start-pos="1455">
                 18</p></div>
@@ -497,6 +510,22 @@
                                                             data-timestamp="1645920000000">2022년 3월 6일</span></span> ~
                 <span class="date-lozenger-container"><span class="date-node" data-node-type="date"
                                                             data-timestamp="1646438400000">2022년 3월 12일</span></span></p>
+            </div>
+        </td>
+        <td rowspan="1" colspan="1" colorname="" data-colwidth="562"><p data-renderer-start-pos="1471">&nbsp;</p></td>
+        <td rowspan="1" colspan="1" colorname="" data-colwidth="179"><p data-renderer-start-pos="1475">&nbsp;</p></td>
+    </tr>
+    <tr>
+        <td rowspan="1" colspan="1" colorname="" data-colwidth="77">
+            <div class="fabric-editor-block-mark sc-uJMKN jFQrcZ" data-align="center"><p data-renderer-start-pos="1455">
+                19</p></div>
+        </td>
+        <td rowspan="1" colspan="1" colorname="" data-colwidth="321">
+            <div class="fabric-editor-block-mark sc-uJMKN jFQrcZ" data-align="center"><p data-renderer-start-pos="1461">
+                <span class="date-lozenger-container"><span class="date-node" data-node-type="date"
+                                                            data-timestamp="1645920000000">2022년 3월 13일</span></span> ~
+                <span class="date-lozenger-container"><span class="date-node" data-node-type="date"
+                                                            data-timestamp="1646438400000">2022년 3월 19일</span></span></p>
             </div>
         </td>
         <td rowspan="1" colspan="1" colorname="" data-colwidth="562"><p data-renderer-start-pos="1471">&nbsp;</p></td>
