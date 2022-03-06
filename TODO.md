@@ -512,7 +512,17 @@
                                                             data-timestamp="1646438400000">2022년 3월 12일</span></span></p>
             </div>
         </td>
-        <td rowspan="1" colspan="1" colorname="" data-colwidth="562"><p data-renderer-start-pos="1471">&nbsp;</p></td>
+        <td rowspan="1" colspan="1" colorname="" data-colwidth="562">
+            <ul class="ak-ul" data-indent-level="1">
+                <li><p data-renderer-start-pos="1146">차주 TO-DO </p>
+                    <ul class="ak-ul" data-indent-level="2">
+                        <li><p data-renderer-start-pos="1160">자동 로그인 구현</p></li>
+                        <li><p data-renderer-start-pos="1160">Doc API(Swagger, Rest-Doc)</p></li>                        
+                        <li><p data-renderer-start-pos="1160">자동 로그인 master merge(다음 오프라인)</p></li>
+                    </ul>
+                </li>
+            </ul>
+        </td>
         <td rowspan="1" colspan="1" colorname="" data-colwidth="179"><p data-renderer-start-pos="1475">&nbsp;</p></td>
     </tr>
     <tr>
