@@ -492,7 +492,7 @@
                         <li><p data-renderer-start-pos="1195">(로그인 체크) Interceptor 적용 - 인가 / 로그</p></li>
                         <li><p data-renderer-start-pos="1195">(로그인 체크) 세션(Controller) - 인증 </p></li>
                         <li><p data-renderer-start-pos="1195">REST DOC </p></li>
-                        <li><p data-renderer-start-pos="1195">*3/6 일요일 오전 11시 회의* </p></li>
+                        <li><p data-renderer-start-pos="1195">*3/6 일요일 오후 2시 회의* </p></li>
                     </ul>
                 </li>
             </ul>
