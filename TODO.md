@@ -538,7 +538,12 @@
                                                             data-timestamp="1646438400000">2022년 3월 19일</span></span></p>
             </div>
         </td>
-        <td rowspan="1" colspan="1" colorname="" data-colwidth="562"><p data-renderer-start-pos="1471">병가</p></td>
+        <td rowspan="1" colspan="1" colorname="" data-colwidth="562">
+            <ul class="ak-ul" data-indent-level="1">
+                <li><p data-renderer-start-pos="1146">병가</p>
+                </li>
+            </ul>
+        </td>
         <td rowspan="1" colspan="1" colorname="" data-colwidth="179"><p data-renderer-start-pos="1475">&nbsp;</p></td>
     </tr>
     <tr>
@@ -554,7 +559,12 @@
                                                             data-timestamp="1646438400000">2022년 3월 26일</span></span></p>
             </div>
         </td>
-        <td rowspan="1" colspan="1" colorname="" data-colwidth="562"><p data-renderer-start-pos="1471">병가</p></td>
+        <td rowspan="1" colspan="1" colorname="" data-colwidth="562">
+            <ul class="ak-ul" data-indent-level="1">
+                <li><p data-renderer-start-pos="1146">병가</p>
+                </li>
+            </ul>
+        </td>
         <td rowspan="1" colspan="1" colorname="" data-colwidth="179"><p data-renderer-start-pos="1475">&nbsp;</p></td>
     </tr>
     <tr>
