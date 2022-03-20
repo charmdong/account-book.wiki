@@ -541,5 +541,21 @@
         <td rowspan="1" colspan="1" colorname="" data-colwidth="562"><p data-renderer-start-pos="1471">&nbsp;</p></td>
         <td rowspan="1" colspan="1" colorname="" data-colwidth="179"><p data-renderer-start-pos="1475">&nbsp;</p></td>
     </tr>
+    <tr>
+        <td rowspan="1" colspan="1" colorname="" data-colwidth="77">
+            <div class="fabric-editor-block-mark sc-uJMKN jFQrcZ" data-align="center"><p data-renderer-start-pos="1455">
+                19</p></div>
+        </td>
+        <td rowspan="1" colspan="1" colorname="" data-colwidth="321">
+            <div class="fabric-editor-block-mark sc-uJMKN jFQrcZ" data-align="center"><p data-renderer-start-pos="1461">
+                <span class="date-lozenger-container"><span class="date-node" data-node-type="date"
+                                                            data-timestamp="1645920000000">2022년 3월 20일</span></span> ~
+                <span class="date-lozenger-container"><span class="date-node" data-node-type="date"
+                                                            data-timestamp="1646438400000">2022년 3월 26일</span></span></p>
+            </div>
+        </td>
+        <td rowspan="1" colspan="1" colorname="" data-colwidth="562"><p data-renderer-start-pos="1471">&nbsp;</p></td>
+        <td rowspan="1" colspan="1" colorname="" data-colwidth="179"><p data-renderer-start-pos="1475">&nbsp;</p></td>
+    </tr>
     </tbody>
 </table>
