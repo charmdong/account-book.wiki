@@ -15,4 +15,4 @@
 
 7. ### [ISSUE](ISSUE)
 8. ### [Utils](Utils)
-9. ### [화면 설계](화면 설계)
+9. ### [화면 설계](https://github.com/charmdong/account-book/wiki/화면-설계)
