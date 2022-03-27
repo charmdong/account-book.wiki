@@ -570,7 +570,7 @@
             </ul>
         </td>
         <td rowspan="1" colspan="1" colorname="" data-colwidth="179">
-            <ul class="ak-ul" data-indent-level="1"><li><p data-renderer-start-pos="1320">3/27 온라인</p></li><ul>
+            <ul class="ak-ul" data-indent-level="1"><li><p data-renderer-start-pos="1320">3/27 온라인 21시</p></li><ul>
         </td>
     </tr>
     <tr>
@@ -597,7 +597,7 @@
             </ul>
         </td>
         <td rowspan="1" colspan="1" colorname="" data-colwidth="179">
-            <ul class="ak-ul" data-indent-level="1"><li><p data-renderer-start-pos="1320">4/5 온라인 9시</p></li><ul>
+            <ul class="ak-ul" data-indent-level="1"><li><p data-renderer-start-pos="1320">4/5 온라인 21시</p></li><ul>
         </td>
     </tr>
     <tr>
